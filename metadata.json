@@ -1,0 +1,6 @@
+{
+  "name": "AHDO",
+  "description": "Advanced Health Development Organization - Premium Corporate Website for International Certification, Auditing, Training, and Sustainable Compliance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
